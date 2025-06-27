@@ -1,97 +1,27 @@
-### Hi there 👋
+# 💫 About Me:
+I’m building a health predictive app that uses historical data to forecast patient health outcomes. The project blends frontend development with backend logic, AI integration, and predictive analytics — aimed at making healthcare more proactive and accessible.<br><br>I’m looking to collaborate on real-world AI-powered apps — especially in healthcare, productivity, and automation. I'm interested in teams building tools that combine user experience, data, and intelligent behavior.<br><br>I’m looking for help improving backend structure for data-heavy applications, optimizing AI integration into web platforms, and exploring scalable deployment strategies.<br><br>I’m refining my ability to integrate AI agents and LLMs into my applications, making them more responsive, intelligent, and useful. I'm also learning to streamline my development workflow using AI tools.<br><br>Ask me about<br>Building AI-integrated apps<br><br>Health tech & predictive systems<br><br>Full-stack web development<br><br>Fun facts<br><br>I love experimenting with AI in real products<br><br>I’m all about building before perfecting
 
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=Fraol-D&theme=dark&background=000000)](https://git.io/streak-stats)
-<p><a href="https://github.com/anuraghazra/github-readme-stats"> 
-   <img align="center" src="https://github-readme-stats.vercel.app/api?username=Fraol-D&show_icons=true&theme=tokyonight" /> 
- </a></p>
- <p align="center">
-  <img src="assets/header.png" />
-</p>
 
-<p align="center">
-   <img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=%237E3ACE&size=35&center=true&vCenter=true&width=450&duration=1500&pause=1000&lines=Fraol+Ashebir+Demisse;MERN+Stack+Developer" width="auto" height="35"/>
-</p>
+## 🌐 Socials:
+[![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Fraol Ashebir) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:fraolashebir84@gmail.com) 
 
-<p align="center">
-  <img alt="Coding GIF" width="300" height="auto" src="assets/coding.gif" />
-</p>
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Fraol-D&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Fraol-D&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Fraol-D&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<h3 align="center">My Interests</h3>
-<p align="center">
-   <img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=%237E3ACE&size=35&center=true&vCenter=true&width=450&duration=1500&pause=1000&lines=Web+Development;Full-Stack+Development;React+and+Node.js;Freelancing" width="auto" height="35"/>
-</p>
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Fraol-D&theme=blue_navy&no-frame=false&no-bg=false&margin-w=4)
 
-<p align="center">Currently learning - Advanced MERN Stack and Business Development</p>
-<p align="center">Currently working on - Freelance projects & personal tech agency startup</p>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
 
-<h3 align="center">Preferred Languages & Technologies</h3>
-<p align="center">
-  <a href="https://fraol.netlify.app" target="_blank">
-    <img align="center" src="assets/javascript.png" alt="JavaScript" height="65" width="65" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://fraol.netlify.app" target="_blank">
-    <img align="center" src="assets/react.png" alt="React" height="65" width="65" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://fraol.netlify.app" target="_blank">
-    <img align="center" src="assets/nodejs.png" alt="Node.js" height="65" width="65" />
-  </a>
-</p>
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Fraol-D&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=fraol-d&hide_border=true&no-bg=true&no-frame=true&layout=compact&theme=transparent&langs_count=10" alt="Top Languages" />
-</p>
+---
+[![](https://visitcount.itsvg.in/api?id=Fraol-D&icon=0&color=13)](https://visitcount.itsvg.in)
 
-<p align="center">
-  <img alt="Commit streak" src="https://github-readme-streak-stats.herokuapp.com/?user=fraol-d&hide_border=true&theme=transparent" />
-</p>
-
-<!--Trophy Section-->
-<div align=center>
-  <img src="https://github-profile-trophy.vercel.app/?username=fraol-d&no-bg=true&no-frame=true&row=2&column=3" />
-</div>
-
-<div align="center">
-  <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=fraol-d&theme=transparent" height="180em" alt="Stats" />
-  <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fraol-d&theme=transparent&exclude=html,CSS,Jupyter%20Notebook" height="180em" alt="Most Commits Languages" />
-  <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fraol-d&theme=transparent&exclude=html,CSS,Jupyter%20Notebook" height="180em" alt="Most Repo Languages" />
-  <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=fraol-d&theme=transparent&utcOffset=3" height="180em" alt="Time Graph" />
-  <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fraol-d&theme=transparent" height="180em" alt="Commitments" />
-</div>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=transparent" alt="Random Dev Quote" />
-</p>
-
-<h3 align="center">Connect with Me</h3>
-<p align="center">
-  <a href="mailto:fraolashebir84@gmail.com" target="_blank">
-    <img align="center" src="assets/gmail.png" alt="mail" height="50" width="55" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://fraol.netlify.app" target="_blank">
-    <img align="center" src="assets/web.png" alt="website" height="50" width="50" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/fraol-ashebir" target="_blank">
-    <img align="center" src="assets/linkedin.png" alt="linkedin" height="60" width="60" />
-  </a>
-</p>
-
-<p align="right"><a href="#top"><img src="https://img.shields.io/static/v1?label&message=Go+to+Top&color=0b6ab3&style=flat&logo" alt="Go to Top" /></a></p>
-
-<!--
-**Fraol-D/Fraol-D** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
