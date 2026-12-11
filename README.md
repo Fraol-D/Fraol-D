@@ -105,7 +105,7 @@ A productivity application for organizing and managing recurring routines.
 
 - Building better **AI-powered products**
 - Deepening my **backend and system design** skills
-- Improving application architecture and scalability
+- Improving applications architecture and scalability
 - Building and shipping products that solve real problems
 - Exploring the intersection of **software, AI, and entrepreneurship**
 
